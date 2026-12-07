@@ -4,7 +4,7 @@
 
 Temporary rules for your coding agent: one line to add, scoped to a chat, a branch, a repo or everywhere, and gone when they stop being true.
 
-"CI is down until tomorrow, don't debug it." "No migrations on this branch." "Serhii is off until Monday." Rules like these don't belong in `CLAUDE.md`, and typed into the chat they don't last: when Claude Code compacts a conversation, your earlier instructions survive only as well as the model-written summary keeps them. Over a long session, a rule can come back reworded or not at all ([#94564](https://github.com/anthropics/claude-code/issues/94564), [#104779](https://github.com/anthropics/claude-code/issues/104779)).
+"CI is down until tomorrow, don't debug it." "No migrations on this branch." "Michael is off until Monday." Rules like these don't belong in `CLAUDE.md`, and typed into the chat they don't last: when Claude Code compacts a conversation, your earlier instructions survive only as well as the model-written summary keeps them. Over a long session, a rule can come back reworded or not at all ([#94564](https://github.com/anthropics/claude-code/issues/94564), [#104779](https://github.com/anthropics/claude-code/issues/104779)).
 
 agent-ledger keeps the lines you mark with `PIN:` outside the conversation and puts them back after every compaction, byte for byte, whatever the summary did. Give a pin an end date and it stops applying then, and the agent is told. It is a small local hook for Claude Code and Codex: no model calls, no server, no database.
 
